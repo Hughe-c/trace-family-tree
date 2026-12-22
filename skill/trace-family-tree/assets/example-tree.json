@@ -1,0 +1,51 @@
+{
+  "title": "Example family tree",
+  "root": "jane",
+  "note": "Oldest generation at the top. Everyone here is invented, to show how the file works.",
+  "sources": ["Family knowledge", "Birth, marriage and census records (invented)"],
+  "people": {
+    "jane": {"name": "Jane Doe", "living": true,
+      "parents": [
+        {"id": "robert", "role": "father", "status": "confirmed", "source": "Family knowledge", "branch": "Father's side"},
+        {"id": "mary", "role": "mother", "status": "confirmed", "source": "Family knowledge", "branch": "Mother's side"}],
+      "siblings": [{"id": "peter", "status": "confirmed", "source": "Family knowledge"}]},
+    "peter": {"name": "Peter Doe", "living": true},
+
+    "robert": {"name": "Robert Doe", "dates": "1948–2015", "detail": "Teacher",
+      "parents": [
+        {"id": "george", "role": "father", "status": "confirmed", "source": "Birth certificate, 1948"},
+        {"id": "alice", "role": "mother", "status": "confirmed", "source": "Birth certificate, 1948"}]},
+    "mary": {"name": "Mary Smith", "living": true,
+      "parents": [
+        {"id": "john", "role": "father", "status": "confirmed", "source": "Family knowledge"},
+        {"id": "helen", "role": "mother", "status": "confirmed", "source": "Family knowledge"}]},
+
+    "george": {"name": "George Doe", "dates": "1920–1991", "detail": "Postman",
+      "parents": [
+        {"id": "arthur", "role": "father", "status": "confirmed", "source": "Marriage certificate, 1946, names his father"},
+        {"id": "emily", "role": "mother", "status": "confirmed", "source": "Birth certificate, 1920"}]},
+    "alice": {"name": "Alice Brown", "dates": "1923–2001", "detail": "Nurse"},
+    "arthur": {"name": "Arthur Doe", "dates": "Born c. 1890", "detail": "Farmer"},
+    "emily": {"name": "Emily White", "dates": "Born c. 1893"},
+
+    "john": {"name": "John Smith", "dates": "1919–1987", "detail": "Carpenter",
+      "parents": [
+        {"id": "henry", "role": "father", "status": "unconfirmed", "chance": 85, "source": "Birth record, 1919",
+         "why": "Two boys called John Smith were born in the town that year. The father's trade fits only one.",
+         "settle": "John's marriage certificate, which should name his father"},
+        {"id": "sarah", "role": "mother", "status": "unconfirmed", "chance": 95, "given": "henry", "source": "Birth record, 1919",
+         "why": "Named only on the same birth record as Henry.",
+         "settle": "The full birth certificate, with her maiden name"}]},
+    "helen": {"name": "Helen Jones", "dates": "1922–2009", "detail": "Shop owner"},
+    "henry": {"name": "Henry Smith", "dates": "Born c. 1888", "detail": "Carpenter",
+      "parents": [
+        {"id": "edward", "role": "father", "status": "confirmed", "source": "Marriage record, 1914, names his father"}]},
+    "sarah": {"name": "Sarah Taylor", "dates": "Born c. 1892"},
+    "edward": {"name": "Edward Smith", "dates": "Born c. 1860", "detail": "Blacksmith",
+      "parents": [
+        {"id": "william", "role": "father", "status": "unconfirmed", "chance": 55, "source": "Census, 1861",
+         "why": "The name and age fit, but so does another family in the next village.",
+         "settle": "Edward's birth certificate"}]},
+    "william": {"name": "William Smith", "dates": "Born c. 1832", "detail": "Farm worker"}
+  }
+}
